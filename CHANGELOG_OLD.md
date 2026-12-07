@@ -1,4 +1,7 @@
 # Older changes
+## 1.3.1 (2026-08-14)
+- Dependency updates
+
 ## 1.3.0 (2026-08-04)
 - Added North American split-phase power calculation mode (splitPhase setting)
 - Added recovery for malformed wallbox responses (bare nan, Infinity, and truncated data)
